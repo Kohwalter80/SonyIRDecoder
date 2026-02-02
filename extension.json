@@ -1,0 +1,13 @@
+{
+  "apiVersion": "1.0.0",
+  "name": "Sony IR Decoder (SIRC)",
+  "version": "1.0.0",
+  "author": "Daniel Kohwalter Catarino",
+  "description": "Decodes Sony SIRC IR signals (12, 15, or 20 bits).",
+  "extensions": {
+    "Sony IR Decoder (SIRC)": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "HighLevelAnalyzer.Hla"
+    }
+  }
+}
